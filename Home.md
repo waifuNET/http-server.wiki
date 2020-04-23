@@ -1,5 +1,6 @@
 Welcome to the http-server wiki!
 
+# If you get an exception "Access denied", then run the project as administrator.
 # Class Server
 In prefix, specify the ip to which the listener will listen. For example: http://localhost:80/
 If your ports are open, then you can connect via ip (you do not need to specify an external ip in prefix)
